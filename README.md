@@ -6,6 +6,20 @@ A practical Python project that turns an accessory catalogue into an analysis-re
 
 > This is an independent portfolio project using a game-item catalogue, not customer transactions or real-world retail sales. Prices are catalogue values in the dataset; they are not revenue, demand or profitability measurements. The original dataset source URL and licence were not included in the supplied files, so no upstream attribution or licence is claimed here.
 
+## Power BI dashboard
+
+![Power BI dashboard](powerbi/images/01_dashboard.png)
+
+72 accessories in 222 colour variants, modelled in Power BI from `accessories_clean.csv`.
+
+- Average buy price **965**, average sell price **269**: the shop pays back **25%** of the buy price.
+- **77%** of variants can be worn by villagers; 12 items are not for sale and are left out of price averages.
+- Slicers: style, colour and source.
+
+![How the data was cleaned](powerbi/images/02_how_the_data_was_cleaned.png)
+
+**File:** [`powerbi/Accessories.pbix`](powerbi/Accessories.pbix). Open the `.pbix` in the free [Power BI Desktop](https://powerbi.microsoft.com/desktop/); the data is stored inside the file, so no setup is needed. Page 2 lists every cleaning decision.
+
 ## Project goals
 
 - Distinguish missing values from meaningful markers such as `NFS` (not for sale) and `NA`.
@@ -19,7 +33,7 @@ A practical Python project that turns an accessory catalogue into an analysis-re
 |---|---|
 | `accessories.csv` | Original catalogue: 222 rows and 22 columns |
 | `accessories_cleaning.ipynb` | Cleaning checks, transformations and exploratory analysis |
-| `accessories_clean.csv` | Cleaned export: 222 rows and 23 columns, including `Not For Sale` |
+| `accessories_clean.csv` | Cleaned export: 222 rows and 20 columns, including `Not For Sale` |
 | `Chart-plots/` | Eleven exported PNG charts |
 | `accessories.csv .png` | Screenshot of the original table |
 | `accessories_clean.csv .png` | Screenshot of the cleaned table |
